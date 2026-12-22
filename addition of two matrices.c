@@ -1,7 +1,8 @@
 #include<stdio.h>
 void main()
 {
-  int m1[3][3],m2[3][3],i,j,m3[3][3];
+  char m1[3][3],m2[3][3],m3[3][3];
+  int i,j;
 printf("enter the 1st matrix elements");
 for(i=0;i<=2;i++)
 {
